@@ -1,0 +1,39 @@
+.navige {
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+  background-color: #0047ba;
+  color: white;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-right: 5px;
+  padding-left: 5px;
+}
+
+a {
+  color: white;
+  margin-right: 25px;
+  font-size: 15px;
+  text-decoration: none;
+}
+
+.icons {
+  display: flex;
+  align-items: center;
+  gap: 15px; /* space between images */
+}
+
+.icons img {
+  width: 20px; /* smaller size */
+  height: 20px;
+  object-fit: contain;
+  cursor: pointer;
+}
+button {
+  gap: 10px;
+  margin-right: 100px;
+}
+
+input {
+}
