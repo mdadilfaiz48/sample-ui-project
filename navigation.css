@@ -25,15 +25,36 @@ a {
 }
 
 .icons img {
+  display: flex;
   width: 20px; /* smaller size */
   height: 20px;
   object-fit: contain;
   cursor: pointer;
 }
-button {
-  gap: 10px;
-  margin-right: 100px;
+
+.search-container {
+  position: relative;
+  display: inline-block;
 }
 
-input {
+.search-container img {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 15px;
+  height: 15px;
+  pointer-events: none; /* so clicking doesn't block input */
+}
+
+.search-container input {
+  padding: 8px 10px 8px 35px; /* add space for icon */
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  width: 250px;
+}
+
+a:hover {
+  color: yellow; /* change text color on hover */
+  border-bottom: 2px solid yellow; /* underline effect */
 }
